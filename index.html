@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Water Tracker</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="icon" href="images/black water logo.jpg">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap" rel="stylesheet">
+</head>
+
+
+
+<body>
+    <header id="header">
+<!--         <img src="images/black water logo.jpg" alt="logo-" id="img"> -->
+        <p id="header-title">Water Tracker</p>
+    </header>
+
+    <div id="gender">
+        <p class="gender-label">Select your gender : </p>
+        
+                <label>
+        <input type="radio" name="gender" value="male" id="male">Male</label>
+
+        <label>
+        <input type="radio" name="gender" value="female" id="female">Female</label>
+        <button id="ap">Show your daily water needs</button>
+        <p id="should"></p>
+    </div>
+
+    <div id="hero">
+        <label for="input-amount" id="label">Enter amount of water (in ml)</label>
+        <input type="number" id="input-amount" placeholder="Enter amount" maxlength="10" min="0">
+        <div id="buttons">
+            <button id="250" >250ml</button>
+            <button id ="500" >500ml</button>
+            <button id="750" >750ml</button>
+            <button id="1000" >1L</button>
+            <button id="submit">Submit</button>
+            
+        </div>
+
+        <div id="tracker">
+            <p id="amount-consumed"></p>
+            <p id="advice"></p>
+        </div>
+
+        <div id="Tracker">
+
+
+            <label for="goal">Your water consumption goal :</label>
+                <select name="goal" id="goal">
+                <option value="selection" id="select-here">select here</option>
+                <option value="2700" id="2.7ml">2.700ml</option>
+                <option value="3700" id="3.7ml">3.700ml</option>
+             </select>
+             <button id="confirm">confirm</button>
+             <span id="result-goal"></span>
+             <p id="jk">
+             </p>
+        </div>
+
+
+        <footer>
+            <p id="copyright">Copyright © 2026 Ouail Aida. All rights reserved.</p>
+        </footer>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>

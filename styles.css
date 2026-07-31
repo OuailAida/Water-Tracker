@@ -1,0 +1,238 @@
+/*CSS*/
+
+*, body , html {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+
+body {
+    font-family: "Segoe UI", Arial,  sans-serif;
+}
+
+#header-title {
+    font-size: 50px;
+    cursor: pointer;
+} 
+
+#header {
+    display: flex;
+    justify-content: center;
+    align-content: space-between;
+    background-color: aqua;
+    padding-bottom: 20px;
+    font-family:"Dancing script", cursive;
+   
+}
+
+#img {
+    width: 50px;
+    margin-bottom: 20px;
+}
+
+#result {
+    height: 200px;
+}
+
+#buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 45px;
+
+}
+
+#hero {
+    display: grid;
+    min-height: 20vh;
+    justify-content: center;
+    align-items: center;
+    align-content: space-between;
+
+}
+
+ #label {
+    font-size: 2.5em;
+    margin-bottom: 45px;
+    font-weight: 600;
+}
+
+#input-amount {
+    border: 1px solid #d1d5db;
+    width: 100%;
+    padding: 12px;
+    border-radius: 20px;
+    font-size: 1.1em;
+    font-weight: 600;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    color: white;
+    background-color: black;
+    font-weight: 600;
+}
+
+button:hover {
+    background-color: rgba(0, 0, 0, 0.655);
+}
+
+button:active {
+    background-color: rgba(0, 0, 0, 0.879);
+}
+
+
+#tracker {
+    height: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#advice {
+    font-size: 3.5em;
+    font-weight: 600;
+    
+}
+
+#submit {
+    background-color: rgb(18, 242, 242);
+    color: white;
+}
+
+#submit:hover {
+     background-color: rgba(46, 244, 244, 0.589);
+}
+
+#submit:active {
+     background-color: rgb(78, 233, 233);
+}
+
+#healthy {
+    display: flex;
+    height: 40px;
+    justify-content: flex-start;
+}
+
+#Tracker {
+    height: 500px;
+    margin-bottom: 230px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 15px;
+    background-color: aqua;
+    border-radius: 50px;
+
+}
+
+#tracker {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+
+label {
+    font-size: 1.5em;
+    font-weight: 700;
+    color:black;
+    
+}
+
+#goal {
+    border: none;
+    padding: 10px;
+    padding-right: 10px;
+    color: white;
+    font-weight: 700;
+    background-color: black;
+    border-radius: 10px; 
+}
+
+
+footer {
+    background-color: black;
+    height: 100px;
+    margin-bottom: 10px;
+    border-radius: 20px;
+}
+
+#confirm {
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+#jk {
+    white-space: pre-line;
+}
+
+#copyright {
+    color: white;
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+    font-weight: 600;
+    align-items: center;
+}
+
+#result-goal {
+    font-weight: 500;
+    font-size: 20px;
+}
+
+
+#gender {
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input[type="radio"] {
+    margin-right: 8px;
+}
+
+.gender-label {
+    font-size: 1.8em;
+    font-weight: 700;
+}
+
+
+#amount-consumed {
+    font-size: 30px;
+    font-weight: 600;
+}
+
+#ap {
+    background-color: aqua;
+    margin-bottom: 20px;
+    color: black;
+}
+#ap:hover {
+    background-color: rgb(53, 237, 237);
+}
+#ap:active {
+    background-color: rgb(108, 235, 235);
+}
+
+
+#ml1 {
+    color: red;
+    font-style: italic;
+    font-weight: 500;
+}
+
+#should {
+    font-weight: 600;
+    color: black;
+    font-family: cursive;
+}
